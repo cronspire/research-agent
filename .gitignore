@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.claude/
+reports/*
+!reports/how-is-ai-changing-digital-marketing-agencies-in-2026-20260531-204603.md
